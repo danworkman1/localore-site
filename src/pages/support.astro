@@ -1,0 +1,138 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const success = Astro.url.searchParams.get('success');
+---
+
+<Layout title="Support">
+	<header class="page-header">
+		<h1>Support</h1>
+		<p>Need help with Localore? We're here to assist you.</p>
+	</header>
+
+	{success && (
+		<div class="success-message">
+			<span class="icon">✓</span>
+			<p>Message sent successfully! We'll get back to you soon.</p>
+		</div>
+	)}
+
+	<section class="faq-section">
+		<div class="section-header">
+			<h2>Frequently Asked Questions</h2>
+			<div class="divider"></div>
+		</div>
+
+		<div class="faq-grid">
+			<div class="faq-card">
+				<h3>Why does Localore need my location?</h3>
+				<p>Your GPS coordinates are used to identify where you are and generate a story about that specific place. Location is only accessed when you tap the generate button and is not stored on our servers after your story is created.</p>
+			</div>
+			<div class="faq-card">
+				<h3>How many stories do I get for free?</h3>
+				<p>Free accounts receive 20 lifetime stories. Your first 10 use high-quality Neural2 voice; the remainder use your device's built-in text-to-speech. Upgrade to Premium for 75 stories per month with Neural2 voice on every story.</p>
+			</div>
+			<div class="faq-card">
+				<h3>What does Premium include?</h3>
+				<p>Premium gives you 75 stories per month, Google Cloud Neural2 TTS on every story, and the ability to add a custom topic (e.g. "birds" or "street art") that the AI weaves into your story.</p>
+			</div>
+			<div class="faq-card">
+				<h3>Is my story history saved?</h3>
+				<p>Yes. All past stories are saved to your Localore account and are browsable from the History tab at any time.</p>
+			</div>
+			<div class="faq-card">
+				<h3>How do I cancel my subscription?</h3>
+				<p>Subscriptions are managed through Apple. Go to <strong>Settings → Apple ID → Subscriptions</strong> on your iPhone to cancel or manage your Localore subscription.</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="contact-cta">
+		<div class="cta-content">
+			<h2>Still need help?</h2>
+			<p>Can't find what you're looking for? Feel free to reach out to us directly.</p>
+			<a href="/contact" class="btn">Send us a Message</a>
+		</div>
+	</section>
+</Layout>
+
+<style>
+	.page-header {
+		text-align: center;
+		margin-bottom: 4rem;
+	}
+
+	.success-message {
+		display: flex;
+		align-items: center;
+		gap: 1rem;
+		background-color: #ffffff;
+		color: var(--success);
+		padding: 1.25rem;
+		border-radius: 0.5rem;
+		margin-bottom: 3rem;
+		border: 1px solid rgba(62, 140, 97, 0.25);
+	}
+
+	.success-message .icon {
+		font-size: 1.25rem;
+		font-weight: bold;
+	}
+
+	.success-message p {
+		margin-bottom: 0;
+		color: var(--success);
+	}
+
+	.section-header {
+		margin-bottom: 2.5rem;
+	}
+
+	.divider {
+		height: 4px;
+		width: 40px;
+		background: var(--primary);
+		margin-top: 0.5rem;
+		border-radius: 2px;
+	}
+
+	.faq-grid {
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 1.5rem;
+		margin-bottom: 4rem;
+	}
+
+	.faq-card {
+		background: var(--surface);
+		padding: 2rem;
+		border-radius: 0.5rem;
+		border: 1px solid var(--border);
+	}
+
+	.faq-card h3 {
+		color: var(--primary);
+		font-size: 1.125rem;
+		margin-bottom: 0.75rem;
+	}
+
+	.faq-card p {
+		margin-bottom: 0;
+		font-size: 0.95rem;
+	}
+
+	.contact-cta {
+		padding: 3rem;
+		border-radius: 0.5rem;
+		text-align: center;
+		border: 1px solid var(--border);
+	}
+
+	.cta-content h2 {
+		margin-bottom: 0.75rem;
+	}
+
+	.cta-content p {
+		margin-bottom: 2rem;
+	}
+</style>

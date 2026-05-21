@@ -10,6 +10,11 @@
   "observability": {
     "enabled": true
   },
+  "vars": {
+    "TURNSTILE_SITE_KEY": "0x4AAAAAADTGUmwfe8AGDKBI",
+    "CONTACT_TO_EMAIL": "support@localoreapp.com",
+    "CONTACT_FROM_EMAIL": "Localore Contact <support@htmltopdfconverter.com.au>"
+  },
   "routes": [
     { "pattern": "localoreapp.com", "custom_domain": true },
     { "pattern": "www.localoreapp.com", "custom_domain": true }

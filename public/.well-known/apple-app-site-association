@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appID": "6Q5SR2HABB.com.danielworkman.localore",
+        "paths": ["/auth/*"]
+      }
+    ]
+  }
+}

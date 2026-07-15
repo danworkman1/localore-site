@@ -2,6 +2,9 @@
 dist/
 # generated types
 .astro/
+# generated from wrangler.jsonc by `wrangler types`; the pre* script hooks
+# regenerate it, so it is never committed.
+worker-configuration.d.ts
 
 # dependencies
 node_modules/

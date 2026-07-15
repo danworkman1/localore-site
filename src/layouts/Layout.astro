@@ -120,6 +120,18 @@ const { title, description = "Localore - AI-powered stories about wherever you a
 				background-color: var(--surface);
 			}
 
+			footer a {
+				color: var(--text-muted);
+				text-decoration: underline;
+				text-underline-offset: 2px;
+				font-weight: 500;
+				transition: color 0.2s;
+			}
+
+			footer a:hover {
+				color: var(--primary-dark);
+			}
+
 			h1, h2, h3 {
 				color: var(--primary-dark);
 				font-weight: 800;
@@ -182,7 +194,7 @@ const { title, description = "Localore - AI-powered stories about wherever you a
 			<slot />
 		</main>
 		<footer>
-			&copy; {new Date().getFullYear()} Localore. Discover the story of where you are.
+			&copy; {new Date().getFullYear()} Localore. Discover the story of where you are. &middot; Built by <a href="https://danielworkman.dev">Daniel Workman</a>
 		</footer>
 	</body>
 </html>

@@ -10,7 +10,11 @@ import Layout from '../layouts/Layout.astro';
 			<p class="subtitle">Discover the story of where you are.</p>
 			<p class="description">Localore uses your location to generate an engaging AI-powered story about your surroundings — covering local history, culture, flora, and things to see — then reads it aloud.</p>
 			<div class="cta">
-				<a href="#" class="btn">Coming Soon to App Store</a>
+				<a href="https://apps.apple.com/app/id6769974492" class="btn">Download on the App Store</a>
+				<div class="qr-block">
+					<img src="/qr-appstore.png" alt="QR code linking to Localore on the App Store" width="140" height="140" loading="lazy" />
+					<p class="qr-caption">Scan with your iPhone camera</p>
+				</div>
 			</div>
 		</div>
 		<div class="hero-glow"></div>
@@ -109,6 +113,26 @@ import Layout from '../layouts/Layout.astro';
 
 	.hero-glow {
 		display: none;
+	}
+
+	.qr-block {
+		margin-top: 2rem;
+	}
+
+	.qr-block img {
+		display: block;
+		margin: 0 auto;
+		background: #ffffff;
+		padding: 8px;
+		border-radius: 12px;
+		border: 1px solid var(--border);
+	}
+
+	.qr-caption {
+		margin: 0.75rem 0 0;
+		font-size: 0.875rem;
+		color: var(--text);
+		opacity: 0.7;
 	}
 
 	.features {

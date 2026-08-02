@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { APP_STORE_URL } from '../config.mjs';
 ---
 
 <Layout title="Home" description="Tap one button, listen, and learn about wherever you happen to be.">
@@ -10,7 +11,7 @@ import Layout from '../layouts/Layout.astro';
 			<p class="subtitle">Discover the story of where you are.</p>
 			<p class="description">Localore uses your location to generate an engaging AI-powered story about your surroundings — covering local history, culture, flora, and things to see — then reads it aloud.</p>
 			<div class="cta">
-				<a href="https://apps.apple.com/app/id6769974492" class="btn">Download on the App Store</a>
+				<a href={APP_STORE_URL} class="btn">Download on the App Store</a>
 				<div class="qr-block">
 					<img src="/qr-appstore.png" alt="QR code linking to Localore on the App Store" width="140" height="140" loading="lazy" />
 					<p class="qr-caption">Scan with your iPhone camera</p>

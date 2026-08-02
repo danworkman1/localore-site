@@ -6,6 +6,10 @@ dist/
 # regenerate it, so it is never committed.
 worker-configuration.d.ts
 
+# generated from APP_STORE_URL by `scripts/generate-qr.mjs`; the pre* script
+# hooks regenerate it, so it is never committed.
+public/qr-appstore.png
+
 # dependencies
 node_modules/
 

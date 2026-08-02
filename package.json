@@ -7,9 +7,10 @@
   },
   "scripts": {
     "cf-typegen": "wrangler types",
-    "predev": "pnpm cf-typegen",
+    "generate:qr": "node scripts/generate-qr.mjs",
+    "predev": "pnpm cf-typegen && pnpm generate:qr",
     "dev": "astro dev",
-    "prebuild": "pnpm cf-typegen",
+    "prebuild": "pnpm cf-typegen && pnpm generate:qr",
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro"
@@ -21,5 +22,8 @@
   },
   "overrides": {
     "vite": "^7"
+  },
+  "devDependencies": {
+    "qrcode": "^1.5.4"
   }
 }

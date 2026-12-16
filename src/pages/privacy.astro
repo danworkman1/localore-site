@@ -5,7 +5,7 @@ import Layout from '../layouts/Layout.astro';
 <Layout title="Privacy Policy">
 	<header class="page-header">
 		<h1>Privacy Policy</h1>
-		<p class="last-updated">Last Updated: {new Date().toLocaleDateString()}</p>
+		<p class="last-updated">Last Updated: 16 December 2026</p>
 	</header>
 
 	<div class="content-wrapper">
@@ -30,6 +30,10 @@ import Layout from '../layouts/Layout.astro';
 				<h3>Purchase Information</h3>
 				<p>Premium subscriptions are processed through Apple In-App Purchase and managed by RevenueCat. We do not store your payment details. RevenueCat notifies us of your subscription status to unlock premium features.</p>
 			</div>
+			<div class="info-box">
+				<h3>Crash Reports</h3>
+				<p>When the app crashes, freezes or hits an error, it sends a report to Sentry so we can find and fix the bug. A report holds the error, your device model, operating system and app version, memory and similar device details, and a short trail of what the app did just before. The app also tells Sentry when it's opened and whether that session crashed, so we can see how often crashes happen. All of this carries a random ID for your install, never your account, name or email, and Sentry is set not to store IP addresses. It's stored in Sentry's EU region (Germany) under <a href="https://sentry.io/privacy/" class="link">Sentry's privacy policy</a>, crash reports are deleted after 30 days, and none of it is used for tracking or advertising.</p>
+			</div>
 		</section>
 
 		<section class="policy-section">
@@ -40,6 +44,7 @@ import Layout from '../layouts/Layout.astro';
 				<li>Generate location-based stories using your GPS coordinates.</li>
 				<li>Save your story history to your account.</li>
 				<li>Manage your subscription and unlock premium features.</li>
+				<li>Find and fix crashes and bugs.</li>
 				<li>Respond to support requests you submit.</li>
 			</ul>
 		</section>
@@ -47,7 +52,7 @@ import Layout from '../layouts/Layout.astro';
 		<section class="policy-section">
 			<h2>Data Sharing</h2>
 			<div class="divider"></div>
-			<p>We do not sell, trade, or otherwise transfer your personal data to outside parties. Your location is shared with Google (Gemini AI) only to generate your requested story. We use Supabase for authentication and data storage, and RevenueCat for subscription management — both under their respective privacy policies.</p>
+			<p>We do not sell or trade your personal data, and we only share it with the services named here. Your location is shared with Google (Gemini AI) only to generate your requested story. We use Supabase for authentication and data storage, RevenueCat for subscription management, and Sentry for crash reports — each under its own privacy policy.</p>
 		</section>
 
 		<section class="policy-section">

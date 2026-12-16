@@ -20,15 +20,23 @@ import Layout from '../layouts/Layout.astro';
 			<div class="divider"></div>
 			<div class="info-box">
 				<h3>Location Data</h3>
-				<p>Localore requests access to your device's GPS location solely to generate a story about your current surroundings. Your precise location is sent to our AI provider to produce the story and is not stored on our servers after the story is generated.</p>
+				<p>Localore only uses your location when you ask for a story. Your phone looks up the name of the place using Apple's maps service, and only that name is sent to us, never your exact position: your street or suburb plus town, state and country when your search radius is 5 km or less, otherwise just your town, state and country. We pass it to Google's Gemini AI to write the story and don't store it with your account.</p>
+			</div>
+			<div class="info-box">
+				<h3>Stories</h3>
+				<p>If you add a custom topic (Premium), the text you type goes to Gemini along with the place name. Premium voices send the story text to Google Cloud Text-to-Speech, and we keep the audio so the same story isn't made twice; it's stored against the story, not against you. Your story history, including where each story was made, and your settings stay on your phone and aren't saved to your account.</p>
 			</div>
 			<div class="info-box">
 				<h3>Account Information</h3>
-				<p>If you create an account, we collect your email address for authentication via Supabase. This is used solely for account management and to save your story history.</p>
+				<p>Each install gets an anonymous account through Supabase, so you can use Localore without signing up. Adding an email and password is optional and keeps your subscription with you across devices and reinstalls. We only use your email to sign you in and send account emails like password resets, and we don't ask for your name.</p>
 			</div>
 			<div class="info-box">
 				<h3>Purchase Information</h3>
-				<p>Premium subscriptions are processed through Apple In-App Purchase and managed by RevenueCat. We do not store your payment details. RevenueCat notifies us of your subscription status to unlock premium features.</p>
+				<p>Premium subscriptions are processed through Apple In-App Purchase and managed by RevenueCat. We do not store your payment details. RevenueCat keeps your purchase history against your account ID and tells us your subscription status to unlock premium features. If you installed Localore from one of our Apple Ads, RevenueCat also gets the campaign, ad group and keyword from Apple, so we can see which ads work.</p>
+			</div>
+			<div class="info-box">
+				<h3>Usage Records</h3>
+				<p>Our server records each story and premium-voice request against your account ID: what kind of request it was, whether it worked, its size, how long it took and when. We also count your stories. We use these to apply story limits, stop abuse and keep our costs in check.</p>
 			</div>
 			<div class="info-box">
 				<h3>Crash Reports</h3>
@@ -41,9 +49,11 @@ import Layout from '../layouts/Layout.astro';
 			<div class="divider"></div>
 			<p>We use the collected information to:</p>
 			<ul class="policy-list">
-				<li>Generate location-based stories using your GPS coordinates.</li>
-				<li>Save your story history to your account.</li>
+				<li>Write stories about the place you're in, using its name and any custom topic you add.</li>
+				<li>Read stories aloud with premium voices.</li>
 				<li>Manage your subscription and unlock premium features.</li>
+				<li>Apply story limits, stop abuse and keep our costs in check.</li>
+				<li>See which of our Apple Ads bring people to Localore.</li>
 				<li>Find and fix crashes and bugs.</li>
 				<li>Respond to support requests you submit.</li>
 			</ul>
@@ -52,7 +62,21 @@ import Layout from '../layouts/Layout.astro';
 		<section class="policy-section">
 			<h2>Data Sharing</h2>
 			<div class="divider"></div>
-			<p>We do not sell or trade your personal data, and we only share it with the services named here. Your location is shared with Google (Gemini AI) only to generate your requested story. We use Supabase for authentication and data storage, RevenueCat for subscription management, and Sentry for crash reports — each under its own privacy policy.</p>
+			<p>We do not sell or trade your data, and none of it is used to track you across other companies' apps or websites. We only share it with these services, each under its own privacy policy:</p>
+			<ul class="policy-list">
+				<li>Apple, to turn your location into a place name and to process payments.</li>
+				<li>Google Gemini AI, which gets your place name and any custom topic to write your story. We use Gemini's paid tier, so Google doesn't use them to improve its products and only keeps them for a limited time to detect abuse and meet legal obligations.</li>
+				<li>Google Cloud Text-to-Speech, which gets the story text for premium voices.</li>
+				<li>Supabase, which hosts your account, usage records and the premium-voice audio.</li>
+				<li>RevenueCat, for subscriptions and Apple Ads results.</li>
+				<li>Sentry, for crash reports.</li>
+			</ul>
+		</section>
+
+		<section class="policy-section">
+			<h2>Deleting Your Account</h2>
+			<div class="divider"></div>
+			<p>Once you've added an email, you can delete your account in the app's Settings. Deleting your account removes your account, its usage records and your RevenueCat purchase record; your subscription itself is managed and cancelled through Apple.</p>
 		</section>
 
 		<section class="policy-section">
